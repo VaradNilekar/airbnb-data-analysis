@@ -39,11 +39,13 @@ hospitality and travel platforms.
 ---
 
 ## 📁 Project Structure
+```
 airbnb-data-analysis/
-│
-├── airbnb_analysis.ipynb   # Main analysis notebook
-├── airbnbData.csv          # Dataset (Boston Airbnb listings)
-└── README.md               # Project documentation
+|
+|-- airbnb_analysis.ipynb   # Main analysis notebook
+|-- airbnbData.csv          # Dataset (Boston Airbnb listings)
+|-- README.md               # Project documentation
+```
 
 ---
 
