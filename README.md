@@ -67,5 +67,5 @@ airbnb-data-analysis/
 
 ## 👤 Author
 **Varad Nilekar**  
-Final Year IT Student | Aspiring Data Analyst  
+Software Engineer | Aspiring Data Analyst  
 [GitHub](https://github.com/VaradNilekar)
